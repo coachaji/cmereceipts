@@ -1,0 +1,5 @@
+{
+  "name": "Receipt Guardian",
+  "description": "An intelligent receipt analysis app that uses Gemini to extract spending data from uploaded receipts and compares it against your predefined budget. Includes a helpful chatbot to answer questions about your spending habits.",
+  "requestFramePermissions": []
+}
